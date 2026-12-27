@@ -18,16 +18,6 @@ const works: WorkItem[] = [
         ],
     },
     {
-        title: "エンタメラバー",
-        image: "entamelover.jpg",
-        description: "エンタメ情報ブログの作り直し",
-        detail: "WordPressで運営していたブログを、記事とURLを引き継いだまま作り直しました。\n出演情報や発売情報は、運営者がスプレッドシートに入力すると自動でサイトに反映されます。",
-        technologies: ["Next.js", "React", "TypeScript", "GitHub Actions", "Google Sheets API", "YouTube Data API"],
-        links: [
-            { label: "サイトはこちら", url: "https://entamelover.com/" },
-        ],
-    },
-    {
         title: "Koo Winter Folio",
         image: "work-myportfolio.jpg",
         description: "ポートフォリオサイト",
