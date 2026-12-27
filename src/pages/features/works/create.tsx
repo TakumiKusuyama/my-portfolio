@@ -8,26 +8,34 @@ import '../../../style/top.css';
 
 const works: WorkItem[] = [
     {
-        title: "Koo Winter Folio",
-        image: "work-myportfolio.jpg",
-        description: "ポートフォリオサイト",
-        detail: "本Webページです。ReactとTypescriptを使用し、ランディングページに仕上げました。",
-        technologies: ["React", "Typescript", "Vite", "Vercel", "Git", "Github"],
+        title: "キッズロードマップ",
+        image: "kidsroadmap.jpg",
+        description: "子育て情報サイト",
+        detail: "妊娠がわかった日から3歳の誕生日までの「やること」を、時系列で案内するサイトです。\n出産予定日か誕生日を入れると、今やることが分かります。手続きの期限、準備リスト、お住まいの自治体の給付も調べられます。",
+        technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Cloudflare Pages"],
         links: [
-            { label: "サイトはこちら", url: "https://koo-winter-folio.vercel.app/" },
-            { label: "GitHub", url: "https://github.com/TakumiKusuyama/my-portfolio" },
+            { label: "サイトはこちら", url: "https://kidsroadmap.com/" },
         ],
     },
     {
-        title: "Travel Compass",
-        image: "travel-compass.jpg",
-        description: "スキー場検索サイト",
-        detail: `私のデビュー作品です。スキー場を検索できるサイトとなっており、出発地的からの距離を比較して一覧表示してくれます。¥n
-        スキー・スノーボードに関する記事も適宜更新しております。`,
-        technologies: ["Spring Boot", "Java", "jQuery", "HTML/CSS", "Linux", "Amazon Lightsail", "Git"],
+        title: "エンタメラバー",
+        image: "entamelover.jpg",
+        description: "エンタメ情報ブログの作り直し",
+        detail: "WordPressで運営していたブログを、記事とURLを引き継いだまま作り直しました。\n出演情報や発売情報は、運営者がスプレッドシートに入力すると自動でサイトに反映されます。",
+        technologies: ["Next.js", "React", "TypeScript", "GitHub Actions", "Google Sheets API", "YouTube Data API"],
         links: [
-            { label: "サイトはこちら", url: "https://travel-compass.com" },
-            { label: "GitHub", url: "https://github.com/TakumiKusuyama/south-tree-app" },
+            { label: "サイトはこちら", url: "https://entamelover.com/" },
+        ],
+    },
+    {
+        title: "Koo Winter Folio",
+        image: "work-myportfolio.jpg",
+        description: "ポートフォリオサイト",
+        detail: "本Webページです。ReactとTypeScriptを使用し、ランディングページに仕上げました。",
+        technologies: ["React", "TypeScript", "Vite", "Vercel", "Git", "GitHub"],
+        links: [
+            { label: "サイトはこちら", url: "https://koo-winter-folio.vercel.app/" },
+            { label: "GitHub", url: "https://github.com/TakumiKusuyama/my-portfolio" },
         ],
     },
 ];
@@ -51,7 +59,7 @@ const Works: React.FC = () => {
                 {works.map((work, index) => (
                     <div className="work-card" key={index} onClick={() => setSelectedWork(work)} data-aos="fade-up">
                         <img src={`images/${work.image}`} alt={work.title} />
-                        <p className="work-title">{work.title}</p>
+                        <p className="work-title">{work.title}<small>{work.description}</small></p>
                     </div>
                 ))}
             </div>
@@ -68,7 +76,7 @@ const Works: React.FC = () => {
                         <img src={`images/${selectedWork.image}`} alt={selectedWork.title} style={{ width: '100%' }} />
 
                         {/* detail（改行処理付き） */}
-                        {selectedWork.detail?.split('¥n').map((line, index) => (
+                        {selectedWork.detail?.split('\n').map((line, index) => (
                             <p style={{ margin: '5px 0 0 0' }} key={index}>{line}</p>
                         ))}
 

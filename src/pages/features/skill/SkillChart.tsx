@@ -14,7 +14,7 @@ const frontAndDesignData: SkillData[] = [
 
 const backEndData: SkillData[] = [
     { subject: "Java", value: 3 },
-    { subject: "Seaser2", value: 3 },
+    { subject: "Seasar2", value: 3 },
     { subject: "Spring Boot3", value: 2 },
     { subject: "MySQL", value: 3 },
     { subject: "PostgreSQL", value: 1 },

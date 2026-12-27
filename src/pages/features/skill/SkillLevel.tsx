@@ -8,7 +8,7 @@ const SkillLevel: React.FC = () => {
     const frontEndLevels: Description = {
         5: "Industry leader",
         4: "Expert leader",
-        3: "Full fiedged",
+        3: "Full-fledged",
         2: "Use a little",
         1: "Beginner",
     };
@@ -16,7 +16,7 @@ const SkillLevel: React.FC = () => {
     const backEndLevels: Description = {
         5: "Industry leader",
         4: "Expert leader",
-        3: "Full fiedged",
+        3: "Full-fledged",
         2: "Use a little",
         1: "Beginner",
     };
@@ -24,7 +24,7 @@ const SkillLevel: React.FC = () => {
     const devOpsLevels: Description = {
         5: "Industry leader",
         4: "Expert leader",
-        3: "Full fiedged",
+        3: "Full-fledged",
         2: "Use a little",
         1: "Beginner",
     };
