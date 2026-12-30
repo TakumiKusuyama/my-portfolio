@@ -6,7 +6,11 @@ const otherSkills = [
     { label: "画面", items: "Next.js、Vue、Nuxt、Tailwind CSS" },
     { label: "サーバー", items: "FastAPI、PHP" },
     { label: "アプリ", items: "Swift、SwiftUI" },
-    { label: "AI", items: "Claude、OpenAI API、Gemini API" },
+    { label: "AI開発", items: "Claude Code、Cursor" },
+    { label: "AI文章", items: "Claude Haiku 4.5、Gemini 2.5 Flash、GPT-4o、GPT-4.1 nano" },
+    { label: "AI画像", items: "Nano Banana 2（Gemini 3.1 Flash Image）" },
+    { label: "AI動画", items: "Veo 3.1、Kling 2.6" },
+    { label: "AI音声", items: "Google Cloud Text-to-Speech、Lyria 3" },
     { label: "環境", items: "Cloudflare、GitHub Actions、WordPress" },
 ];
 

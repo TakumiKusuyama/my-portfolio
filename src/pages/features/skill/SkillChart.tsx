@@ -30,12 +30,22 @@ const devOpsData: SkillData[] = [
     { subject: "GA4/GTM", value: 2 },
 ];
 
+const aiData: SkillData[] = [
+    { subject: "Claude Code", value: 4 },
+    { subject: "Claude API", value: 2 },
+    { subject: "OpenAI API", value: 2 },
+    { subject: "Nano Banana 2", value: 2 },
+    { subject: "Gemini API", value: 3 },
+    { subject: "Veo/Kling", value: 2 },
+];
+
 const SkillChart: React.FC = () => {
     return (
         <div className={styles.container}>
             <RadarChartBlock title="Front-And-Design" color="#f78ca2" data={frontAndDesignData} />
             <RadarChartBlock title="Back-End" color="#80cbc4" data={backEndData} />
             <RadarChartBlock title="DevOps" color="#ffd180" data={devOpsData} />
+            <RadarChartBlock title="AI" color="#9fa8da" data={aiData} />
         </div>
     );
 };
