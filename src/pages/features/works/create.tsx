@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { WorkItem } from "../../../types";
+import samples from "../../../data/samples.json";
 import Modal from 'react-modal';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
@@ -30,6 +31,22 @@ const works: WorkItem[] = [
     },
 ];
 
+type Sample = { id: string; title: string; detail: string; added: string; label?: string; image?: boolean };
+
+// 自主制作の作品（受注した仕事ではない）。1件足すときは src/data/samples.json の先頭に書き、画像を
+// public/images/sample-<id>.jpg に置く。サイトは見本を public/samples/<id>/ に、ロゴや印刷物は
+// image を true にして大きい画像を public/images/sample-<id>-full.jpg に置く
+const concepts: WorkItem[] = (samples as Sample[]).map((s) => ({
+    title: s.title,
+    image: `sample-${s.id}.jpg`,
+    description: s.label ?? "コンセプトデザイン",
+    detail: `${s.detail}\n※自主制作のデザインです。${s.image ? "" : "名前、文章、価格は仮のものです。"}`,
+    technologies: s.image ? undefined : ["HTML", "CSS", "JavaScript"],
+    links: [s.image
+        ? { label: "大きい画像を見る", url: `/images/sample-${s.id}-full.jpg` }
+        : { label: "サイトを見る", url: `/samples/${s.id}/index.html` }],
+}));
+
 Modal.setAppElement('#root');
 
 const Works: React.FC = () => {
@@ -46,8 +63,8 @@ const Works: React.FC = () => {
                 腕によりをかけて制作した、愛すべき成果物たちをご紹介します。
             </p>
             <div className="works-grid">
-                {works.map((work, index) => (
-                    <div className="work-card" key={index} onClick={() => setSelectedWork(work)} data-aos="fade-up">
+                {[...works, ...concepts].map((work) => (
+                    <div className="work-card" key={work.image} onClick={() => setSelectedWork(work)} data-aos="fade-up">
                         <img src={`images/${work.image}`} alt={work.title} />
                         <p className="work-title">{work.title}<small>{work.description}</small></p>
                     </div>
