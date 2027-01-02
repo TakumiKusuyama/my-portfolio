@@ -25,7 +25,7 @@ const AboutFeature: React.FC = () => {
                     <Col md={6}>
                         <Card>
                             <Card.Body>
-                                <Card.Text>東京都在住のシステムエンジニア</Card.Text>
+                                <Card.Text>東京都在住のITコンサルタント</Card.Text>
                                 <Card.Text>大学で情報工学を学んだのち、外資系ITコンサルティング企業でECサイトや銀行アプリの開発に従事。本業の傍ら、個人でサイトやアプリの開発に取り組んでいる。</Card.Text>
                                 <Card.Text>インフラからフロントエンド/バックエンド、プロジェクトリーダーまで、幅広く経験してきた。最近は、生成AIを使った機能の開発や作業の自動化にも力を入れている。</Card.Text>
                                 <Card.Text>趣味は、ウィンタースポーツ。スキーとスノーボードのどちらかに絞ることができず、どちらも嗜んでいる。</Card.Text>
