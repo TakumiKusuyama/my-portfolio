@@ -5,8 +5,8 @@ import styles from "../../../style/skill.module.css";
 
 const frontAndDesignData: SkillData[] = [
     { subject: "HTML/CSS", value: 3 },
-    { subject: "React", value: 2 },
-    { subject: "jQuery", value: 3 },
+    { subject: "React", value: 3 },
+    { subject: "Next.js", value: 3 },
     { subject: "JavaScript/TypeScript", value: 3 },
     { subject: "Canva", value: 2 },
     { subject: "Figma", value: 1 },
@@ -14,19 +14,19 @@ const frontAndDesignData: SkillData[] = [
 
 const backEndData: SkillData[] = [
     { subject: "Java", value: 3 },
-    { subject: "Seasar2", value: 3 },
+    { subject: "Python", value: 3 },
+    { subject: "Node.js", value: 2 },
     { subject: "Spring Boot3", value: 2 },
     { subject: "MySQL", value: 3 },
     { subject: "PostgreSQL", value: 1 },
-    { subject: "Python", value: 1 },
 ];
 
 const devOpsData: SkillData[] = [
     { subject: "Linux", value: 3 },
     { subject: "Git/GitHub", value: 3 },
     { subject: "AWS", value: 2 },
-    { subject: "Agile Development", value: 2 },
-    { subject: "Docker", value: 1 },
+    { subject: "GitHub Actions", value: 3 },
+    { subject: "Cloudflare", value: 2 },
     { subject: "GA4/GTM", value: 2 },
 ];
 
